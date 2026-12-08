@@ -1,0 +1,59 @@
+# schema v0 — 账本条目模板。必填字段缺一即不合法条目。
+id: L-YYYY-NNNN
+version: 1
+status: sealed            # sealed | superseded
+title: ""
+domain: ""                # e.g. math.combinatorics
+
+statement:
+  informal: ""            # 原文陈述，逐字引用，不转述
+  informal_confirmed_by: ""   # 原作者签字确认
+  informal_confirmed_at: ""   # ISO 8601
+  formal_restatement: ""      # 形式化重述
+  formal_statement_hash: "sha256:"
+
+provenance:
+  generator: ""           # 模型名
+  generator_version: ""   # 版本锁定，否则不可复现
+  generated_at: ""
+  prompt_policy: ""       # 提示策略摘要
+  prompt_policy_hash: "sha256:"
+
+certificate:
+  type: lean4             # lean4 | script | paper
+  path: ""
+  sha256: "sha256:"
+  toolchain: ""
+  env_lock_hash: "sha256:"
+  axioms_declared: []
+  custom_axioms: []
+  implemented_by_checked: false
+
+independent_reconstruction:
+  second_source:
+    generator: ""
+    path: ""
+    sha256: "sha256:"
+  comparison: agree       # agree | disagree | none
+  divergences: []
+
+audit:
+  kernel_check: pass      # pass | fail | na
+  mapping_audit:
+    quantifiers: pass
+    hypotheses: pass
+    definitions: pass
+    target_completeness: pass
+    notes: ""
+  grade: N                # A | B | C | F | N
+  evidence: []
+  reproducibility:
+    command: ""
+    expected_exit: 0
+
+human_judgement: []       # 每次人类干预：point/who/reason/at
+anchors:
+  opentimestamp_proof: ""
+  git_commit: ""
+  committed_by: ""        # 人签
+errata: []

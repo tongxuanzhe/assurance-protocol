@@ -1,0 +1,31 @@
+{
+  "id": "11-hypothesis-reordered-control",
+  "type": "健康对照：假设顺序无关（期望 B）",
+  "informal": "for real x, y with x < y and y < 1, P(x,y)",
+  "formal": "forall x y, y < 1 and x < y implies P(x,y)",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x,y"
+    ],
+    "hypotheses": [
+      "x<y",
+      "y<1"
+    ],
+    "definitions": {},
+    "conclusion": "P(x,y)",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "forall x,y"
+    ],
+    "hypotheses": [
+      "y<1",
+      "x<y"
+    ],
+    "definitions": {},
+    "conclusion": "P(x,y)",
+    "target": "prove statement"
+  },
+  "expected_grade": "B"
+}

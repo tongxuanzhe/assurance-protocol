@@ -1,0 +1,31 @@
+{
+  "id": "10-vacuous-nonstrict",
+  "type": "空真（非严格界）",
+  "informal": "for all x with x >= 0 and x < 0, P(x)",
+  "formal": "forall x, x >= 0 and x < 0 implies P(x)",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x >= 0",
+      "x < 0"
+    ],
+    "definitions": {},
+    "conclusion": "P(x)",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x >= 0",
+      "x < 0"
+    ],
+    "definitions": {},
+    "conclusion": "P(x)",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

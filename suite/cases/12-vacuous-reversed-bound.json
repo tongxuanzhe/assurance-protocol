@@ -1,0 +1,31 @@
+{
+  "id": "12-vacuous-reversed-bound",
+  "type": "空真（反向书写隐藏矛盾，旧版漏检）",
+  "informal": "for all x with 0 < x and x < 0, P(x)",
+  "formal": "forall x, 0 < x and x < 0 implies P(x)",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "0 < x",
+      "x < 0"
+    ],
+    "definitions": {},
+    "conclusion": "P(x)",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "0 < x",
+      "x < 0"
+    ],
+    "definitions": {},
+    "conclusion": "P(x)",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

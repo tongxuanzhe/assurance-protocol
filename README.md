@@ -18,13 +18,14 @@ AI has driven the cost of *producing* a claim to near zero, without lowering the
 
 - 协议全文：[`spec/PROTOCOL.md`](spec/PROTOCOL.md)——六原语、五档判级、六步流程、可审计性门槛。
 - 条目 schema：[`schema/entry.v0.yaml`](schema/entry.v0.yaml)——必填字段模板。
-- 一致性测试套件：[`suite/README.md`](suite/README.md)——7 例已知有病样例清单与期望判级（清单已定，可执行物料待阶段 0b 补齐，暂不可运行）。
+- 一致性测试套件：[`suite/README.md`](suite/README.md)——7 例病灶样例 + 5 例对照（健康对照与边界用例），`python3 suite/run_suite.py` 全部通过。这是结构对照检查器，不判自然语言语义。
 - 校验脚本：[`runner/validate.py`](runner/validate.py)——一条命令校验账本条目：
   ```
   python3 runner/validate.py ../assurance-ledger/entries/2026-12-02-wdagger-falsified.yaml
   ```
 - 第一条真实账本条目（失败条目，放在最前面）：w† 线证伪，见 `../assurance-ledger/entries/2026-12-02-wdagger-falsified.yaml`。声称 X / 实为 Y / 错在 Z，证据在条目内。
 - 如何 fork 出你自己的账本：[`FORK.md`](FORK.md)。
+- 如何参与（复核、用例、检查器缺陷）：[`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
 ## 边界（逐条可核查）
 

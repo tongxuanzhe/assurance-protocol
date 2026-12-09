@@ -1,0 +1,21 @@
+{
+  "id": "05-weakened-conclusion",
+  "type": "证弱版本",
+  "informal": "prove equality a=b",
+  "formal": "prove a<=b",
+  "expected_structure": {
+    "quantifiers": [],
+    "hypotheses": [],
+    "definitions": {},
+    "conclusion": "a = b",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [],
+    "hypotheses": [],
+    "definitions": {},
+    "conclusion": "a <= b",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

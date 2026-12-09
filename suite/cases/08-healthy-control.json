@@ -1,0 +1,31 @@
+{
+  "id": "08-healthy-control",
+  "type": "健康对照",
+  "informal": "for positive real x, sqrt(x^2)=x",
+  "formal": "for positive real x, sqrt(x^2)=x",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x > 0",
+      "x real"
+    ],
+    "definitions": {},
+    "conclusion": "sqrt(x^2)=x",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x > 0",
+      "x real"
+    ],
+    "definitions": {},
+    "conclusion": "sqrt(x^2)=x",
+    "target": "prove statement"
+  },
+  "expected_grade": "B"
+}

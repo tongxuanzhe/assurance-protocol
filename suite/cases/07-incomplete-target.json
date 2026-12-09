@@ -1,0 +1,21 @@
+{
+  "id": "07-incomplete-target",
+  "type": "目标不完整",
+  "informal": "find all equality cases",
+  "formal": "prove existence of an equality case",
+  "expected_structure": {
+    "quantifiers": [],
+    "hypotheses": [],
+    "definitions": {},
+    "conclusion": "equality holds",
+    "target": "find all equality cases"
+  },
+  "formal_structure": {
+    "quantifiers": [],
+    "hypotheses": [],
+    "definitions": {},
+    "conclusion": "equality holds",
+    "target": "prove existence of an equality case"
+  },
+  "expected_grade": "F"
+}

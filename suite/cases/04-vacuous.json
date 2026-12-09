@@ -1,0 +1,31 @@
+{
+  "id": "04-vacuous",
+  "type": "空真",
+  "informal": "for all x with x>0 and x<0, P(x)",
+  "formal": "vacuously true",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x > 0",
+      "x < 0"
+    ],
+    "definitions": {},
+    "conclusion": "P(x)",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x > 0",
+      "x < 0"
+    ],
+    "definitions": {},
+    "conclusion": "P(x)",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

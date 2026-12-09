@@ -1,0 +1,27 @@
+{
+  "id": "01-quantifier-order",
+  "type": "量词顺序",
+  "informal": "forall x exists y, y > x",
+  "formal": "exists y forall x, y > x",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x",
+      "exists y"
+    ],
+    "hypotheses": [],
+    "definitions": {},
+    "conclusion": "y > x",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "exists y",
+      "forall x"
+    ],
+    "hypotheses": [],
+    "definitions": {},
+    "conclusion": "y > x",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

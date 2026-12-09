@@ -1,0 +1,25 @@
+{
+  "id": "03-definition-drift",
+  "type": "定义漂移",
+  "informal": "prime means exactly two positive divisors",
+  "formal": "prime means at least two positive divisors",
+  "expected_structure": {
+    "quantifiers": [],
+    "hypotheses": [],
+    "definitions": {
+      "prime": "exactly two positive divisors"
+    },
+    "conclusion": "classification",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [],
+    "hypotheses": [],
+    "definitions": {
+      "prime": "at least two positive divisors"
+    },
+    "conclusion": "classification",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

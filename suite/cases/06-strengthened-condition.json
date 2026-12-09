@@ -1,0 +1,26 @@
+{
+  "id": "06-strengthened-condition",
+  "type": "条件被加强",
+  "informal": "for differentiable f, conclusion",
+  "formal": "for f with bounded derivative, conclusion",
+  "expected_structure": {
+    "quantifiers": [],
+    "hypotheses": [
+      "f differentiable"
+    ],
+    "definitions": {},
+    "conclusion": "C",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [],
+    "hypotheses": [
+      "f differentiable",
+      "derivative bounded"
+    ],
+    "definitions": {},
+    "conclusion": "C",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}

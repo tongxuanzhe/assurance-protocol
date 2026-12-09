@@ -1,0 +1,30 @@
+{
+  "id": "02-missing-hypothesis",
+  "type": "隐含假设缺失",
+  "informal": "for positive real x, sqrt(x^2)=x",
+  "formal": "for real x, sqrt(x^2)=x",
+  "expected_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x > 0",
+      "x real"
+    ],
+    "definitions": {},
+    "conclusion": "sqrt(x^2)=x",
+    "target": "prove statement"
+  },
+  "formal_structure": {
+    "quantifiers": [
+      "forall x"
+    ],
+    "hypotheses": [
+      "x real"
+    ],
+    "definitions": {},
+    "conclusion": "sqrt(x^2)=x",
+    "target": "prove statement"
+  },
+  "expected_grade": "F"
+}
